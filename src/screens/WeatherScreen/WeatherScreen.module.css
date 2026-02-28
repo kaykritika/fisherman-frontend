@@ -1,0 +1,129 @@
+.root {
+  height: 100%;
+  width: 100%;
+  overflow: auto;
+  padding: 10px 10px 10px;
+  display: grid;
+  gap: 12px;
+  align-content: start;
+  background: var(--bg);
+}
+
+.statusBanner {
+  border-radius: 16px;
+  padding: 14px 14px;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  box-shadow: var(--shadow-sm);
+}
+
+.statusBanner_good {
+  border-color: rgba(13, 148, 136, 0.35);
+  background: rgba(13, 148, 136, 0.10);
+}
+
+.statusBanner_bad {
+  border-color: rgba(220, 38, 38, 0.35);
+  background: rgba(220, 38, 38, 0.08);
+}
+
+.statusTitle {
+  font-size: 22px;
+  font-weight: 950;
+  letter-spacing: 0.2px;
+  color: var(--text);
+}
+
+.statusSub {
+  margin-top: 6px;
+  font-size: 13px;
+  color: var(--text-2);
+  line-height: 1.25;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.card {
+  border-radius: 14px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  padding: 12px;
+  min-height: 88px;
+  display: grid;
+  align-content: start;
+  gap: 6px;
+  box-shadow: var(--shadow-sm);
+}
+
+.cardKey {
+  font-size: 12px;
+  color: var(--text-muted);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+}
+
+.cardVal {
+  font-size: 20px;
+  font-weight: 900;
+  color: var(--text);
+}
+
+.harborCard {
+  border-radius: 14px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  padding: 12px;
+  display: grid;
+  gap: 8px;
+  box-shadow: var(--shadow-sm);
+}
+
+.harborRow {
+  display: grid;
+  grid-template-columns: 28px 1fr auto;
+  gap: 10px;
+  align-items: center;
+}
+
+.harborIcon {
+  width: 28px;
+  height: 28px;
+  border-radius: 10px;
+  background: var(--border-soft);
+  border: 1px solid var(--border);
+  display: grid;
+  place-items: center;
+  color: var(--text-2);
+}
+
+.harborKey {
+  font-size: 12px;
+  color: var(--text-muted);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+}
+
+.harborName {
+  font-size: 14px;
+  font-weight: 850;
+  line-height: 1.2;
+  color: var(--text);
+}
+
+.harborDist {
+  font-size: 14px;
+  font-weight: 900;
+  color: var(--text);
+}
+
+.harborMeta {
+  font-size: 12px;
+  color: var(--text-2);
+}
+

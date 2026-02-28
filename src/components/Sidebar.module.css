@@ -1,0 +1,129 @@
+.sidebar {
+  width: 280px;
+  max-width: 40vw;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: calc(16px + env(safe-area-inset-top)) 14px 14px;
+  background: var(--panel);
+  border-right: 1px solid var(--border);
+}
+
+.brand {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 6px 8px;
+}
+
+.brandText {
+  min-width: 0;
+  display: grid;
+  gap: 2px;
+}
+
+.brandMark {
+  width: 16px;
+  height: 16px;
+  border-radius: 7px;
+  background: linear-gradient(135deg, var(--teal-600), var(--amber-500));
+}
+
+.brandTitle {
+  font-weight: 950;
+  letter-spacing: 0.2px;
+  color: var(--text);
+  line-height: 1.1;
+  font-size: 18px;
+}
+
+.brandSub {
+  font-size: 12px;
+  color: var(--text-2);
+  line-height: 1.1;
+}
+
+.nav {
+  display: grid;
+  gap: 6px;
+  align-content: start;
+}
+
+.navItem {
+  appearance: none;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-2);
+  border-radius: 12px;
+  padding: 12px 12px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  text-align: left;
+  cursor: pointer;
+  transition: background 120ms ease, border-color 120ms ease, transform 80ms ease, box-shadow 120ms ease;
+}
+
+.navItemInactive:hover {
+  background: rgba(15, 23, 42, 0.04);
+  border-color: var(--border);
+}
+
+.navItemActive {
+  color: var(--teal-700);
+  border-color: rgba(13, 148, 136, 0.22);
+  background: rgba(13, 148, 136, 0.10);
+  box-shadow: inset 3px 0 0 var(--teal-600);
+}
+
+.navItemInactive:active {
+  transform: translateY(1px);
+}
+
+.icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  background: var(--border-soft);
+  border: 1px solid var(--border);
+  display: grid;
+  place-items: center;
+  color: currentColor;
+}
+
+.label {
+  font-weight: 850;
+  letter-spacing: 0.2px;
+  color: var(--text);
+  font-size: 14px;
+}
+
+@media (max-width: 760px) {
+  .sidebar {
+    width: 92px;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .brand {
+    justify-content: center;
+  }
+
+  .brandText {
+    display: none;
+  }
+
+  .navItem {
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    padding: 10px 8px;
+    gap: 6px;
+  }
+
+  .label {
+    font-size: 12px;
+  }
+}
+

@@ -1,0 +1,288 @@
+.root {
+  height: 100%;
+  width: 100%;
+  overflow: auto;
+  background: var(--bg);
+  padding: 14px 14px 14px;
+  display: grid;
+  align-content: start;
+}
+
+.center {
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto;
+  display: grid;
+  gap: 14px;
+  justify-items: center;
+}
+
+.sosButton {
+  width: min(360px, 100%);
+  height: 150px;
+  border: 0;
+  border-radius: 18px;
+  background: var(--red-600);
+  color: #ffffff;
+  box-shadow: var(--shadow-sm);
+  display: grid;
+  place-items: center;
+  gap: 6px;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.sosButton:active {
+  transform: translateY(1px);
+}
+
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  background: rgba(15, 23, 42, 0.45);
+  display: grid;
+  place-items: center;
+  padding: 16px;
+}
+
+.modal {
+  width: min(520px, 100%);
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 14px;
+  box-shadow: 0 18px 50px rgba(15, 23, 42, 0.25);
+}
+
+.modalTitle {
+  font-size: 18px;
+  font-weight: 950;
+  color: var(--text);
+  letter-spacing: 0.2px;
+}
+
+.modalBody {
+  margin-top: 8px;
+  font-size: 14px;
+  color: var(--text-2);
+  line-height: 1.35;
+}
+
+.modalActions {
+  margin-top: 12px;
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+.modalCancel,
+.modalConfirm {
+  border-radius: 12px;
+  padding: 10px 12px;
+  font-weight: 850;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  color: var(--text);
+}
+
+.modalConfirm {
+  border: 0;
+  background: var(--red-600);
+  color: #ffffff;
+}
+
+.sosIcon {
+  display: grid;
+  place-items: center;
+}
+
+.sosText {
+  font-size: 28px;
+  line-height: 1;
+}
+
+.coords {
+  width: min(520px, 100%);
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 12px;
+  box-shadow: var(--shadow-sm);
+}
+
+.coordsLabel {
+  font-size: 12px;
+  color: var(--text-muted);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+}
+
+.coordsValue {
+  margin-top: 6px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-size: 14px;
+  color: var(--text);
+  line-height: 1.25;
+}
+
+.coordsMeta {
+  margin-top: 6px;
+  font-size: 12px;
+  color: var(--text-2);
+}
+
+.secondaryButton {
+  width: min(520px, 100%);
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  color: var(--text);
+  padding: 12px 12px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: var(--shadow-sm);
+}
+
+.secondaryIcon {
+  color: var(--amber-500);
+  display: grid;
+  place-items: center;
+}
+
+.reportCard {
+  width: min(520px, 100%);
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 12px;
+  display: grid;
+  gap: 12px;
+  box-shadow: var(--shadow-sm);
+}
+
+.reportHeader {
+  font-size: 18px;
+  font-weight: 900;
+  letter-spacing: 0.02em;
+  color: var(--text);
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+}
+
+.fieldLabel {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 12px;
+  color: var(--text-muted);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+}
+
+.fieldLabelIcon {
+  color: var(--text-2);
+}
+
+.fileInput {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 10px;
+  background: var(--panel);
+  color: var(--text);
+}
+
+.textarea {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 10px;
+  background: var(--panel);
+  color: var(--text);
+  font-size: 14px;
+  resize: vertical;
+}
+
+.textarea::placeholder {
+  color: var(--text-muted);
+}
+
+.hint {
+  font-size: 12px;
+  color: var(--text-2);
+}
+
+.submitButton {
+  width: 100%;
+  border: 0;
+  border-radius: 12px;
+  background: var(--teal-600);
+  color: #ffffff;
+  padding: 12px 12px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: var(--shadow-sm);
+}
+
+.submitButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.submitIcon {
+  display: grid;
+  place-items: center;
+}
+
+.rootSent {
+  background: rgba(5, 150, 105, 0.10);
+}
+
+.confirmCard {
+  width: min(520px, 100%);
+  margin: 0 auto;
+  background: var(--panel);
+  border: 1px solid rgba(5, 150, 105, 0.35);
+  border-radius: 16px;
+  padding: 16px 14px;
+  box-shadow: var(--shadow-sm);
+  display: grid;
+  gap: 6px;
+  justify-items: center;
+  text-align: center;
+}
+
+.confirmIcon {
+  color: var(--emerald-600);
+}
+
+.confirmTitle {
+  font-size: 20px;
+  font-weight: 950;
+  color: var(--text);
+}
+
+.confirmBody {
+  font-size: 14px;
+  color: var(--text-2);
+}
+
+.confirmTime {
+  margin-top: 4px;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
